@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ТВОЙ_НИК.github.io/chvvmu-2027/sitemap.xml
